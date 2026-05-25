@@ -1,0 +1,11 @@
+Review,Cleaned_Review,Sentiment,Scores,Compound_Score
+This product is amazing and works perfectly!,product amazing works perfectly,Positive,"{'neg': 0.0, 'neu': 0.2, 'pos': 0.8, 'compound': 0.8402}",0.8402
+Worst purchase ever. Totally disappointed.,worst purchase ever totally disappointed,Negative,"{'neg': 0.714, 'neu': 0.286, 'pos': 0.0, 'compound': -0.8173}",-0.8173
+The delivery was okay and packaging was average.,delivery okay packaging average,Positive,"{'neg': 0.0, 'neu': 0.612, 'pos': 0.388, 'compound': 0.2263}",0.2263
+I absolutely love this phone. Excellent camera quality.,absolutely love phone excellent camera quality,Positive,"{'neg': 0.0, 'neu': 0.321, 'pos': 0.679, 'compound': 0.8576}",0.8576
+Battery life is terrible and performance is slow.,battery life terrible performance slow,Negative,"{'neg': 0.437, 'neu': 0.563, 'pos': 0.0, 'compound': -0.4767}",-0.4767
+Customer service was very helpful and friendly.,customer service helpful friendly,Positive,"{'neg': 0.0, 'neu': 0.25, 'pos': 0.75, 'compound': 0.7184}",0.7184
+"Not bad, but could be much better.",bad could much better,Negative,"{'neg': 0.417, 'neu': 0.238, 'pos': 0.345, 'compound': -0.1531}",-0.1531
+Fantastic experience. Highly recommended!,fantastic experience highly recommended,Positive,"{'neg': 0.0, 'neu': 0.26, 'pos': 0.74, 'compound': 0.6901}",0.6901
+I hate this app. It crashes every time.,hate app crashes every time,Negative,"{'neg': 0.481, 'neu': 0.519, 'pos': 0.0, 'compound': -0.5719}",-0.5719
+"The movie was fine, nothing special.",movie fine nothing special,Positive,"{'neg': 0.373, 'neu': 0.33, 'pos': 0.297, 'compound': -0.1174}",-0.1174
